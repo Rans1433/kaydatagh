@@ -42,7 +42,7 @@ const mtncards = [
 ];
 
 
-let mtnAvailable = false;
+let mtnAvailable = true;
 
 const alertBox = document.getElementById("mtnAlert");
 const cards = document.getElementById("bundle-cards");
